@@ -1,0 +1,23 @@
+{
+  "repo": "the-witcher-3-wild-hunt-complete-edition",
+  "product": "The Witcher 3 Wild Hunt Complete Edition",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "witcher-3-wild-hunt",
+    "witcher-3",
+    "witcher-3-hunt",
+    "witcher-3-3",
+    "how-to-install-witcher-3",
+    "how-to-setup-witcher-3",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "The Witcher 3 Wild Hunt Complete Edition"
+}
